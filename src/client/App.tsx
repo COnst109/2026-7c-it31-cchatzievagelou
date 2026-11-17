@@ -29,6 +29,7 @@ export function App() {
             <span class="text-xs uppercase tracking-wide text-slate-500">{item.category}</span>
             <h2 class="font-semibold">{item.title}</h2>
             {item.note && <p class="text-sm text-slate-600">{item.note}</p>}
+            <p class="text-sm text-slate-600">Schwierigkeit: {item.difficulty}/5</p>
           </li>
         ))}
       </ul>
