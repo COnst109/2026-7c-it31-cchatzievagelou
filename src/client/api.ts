@@ -34,7 +34,10 @@ const KEY = 'kepler-fullstack-items'
 function load(): Item[] {
   try {
     const raw = localStorage.getItem(KEY)
-    if (raw) return JSON.parse(raw) as Item[]
+    if (raw) {
+      const items = JSON.parse(raw) as Item[]
+      return items.map((item) => ({ ...item, difficulty: item.difficulty ?? 3 }))
+    }
   } catch {
     /* localStorage nicht verfügbar (z. B. Privatmodus) -> Demodaten */
   }

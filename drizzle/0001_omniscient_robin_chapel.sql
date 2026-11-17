@@ -1,0 +1,1 @@
+ALTER TABLE `items` ADD `difficulty` integer DEFAULT 3 NOT NULL;
