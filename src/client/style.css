@@ -2,6 +2,6 @@
 
 /* Eigene Farben: ändere sie hier einmal, dann gelten sie überall (Tailwind: bg-brand, text-brand ...) */
 @theme {
-  --color-brand: #7c3aed;
-  --color-brand-dark: #5b21b6;
+  --color-brand: #16a34a;
+  --color-brand-dark: #15803d;
 }
