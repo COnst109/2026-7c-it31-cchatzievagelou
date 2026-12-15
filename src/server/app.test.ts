@@ -92,4 +92,9 @@ describe('API', () => {
     const res = await app().request('/api/items/999', { method: 'DELETE' })
     expect(res.status).toBe(404)
   })
+
+  it('DELETE mit ungültiger ID liefert 400', async () => {
+    const res = await app().request('/api/items/abc', { method: 'DELETE' })
+    expect(res.status).toBe(400)
+  })
 })
